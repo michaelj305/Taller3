@@ -10,6 +10,7 @@ public class CafeBase implements Cafe {
     @Override
     public double costo() {
         return 2000; // Precio base del café
+        
     }
 }
 
